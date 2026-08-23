@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/
+.agents/
+
+# Runtime outputs
+downloads/
+vector-db/
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov
+*.avi
+*.webm
+
+# Generated reports / exports
+*.pdf
+*.txt
